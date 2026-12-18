@@ -63,7 +63,3 @@ O script é mantido como um arquivo único (não dividido em módulos) — as et
 ### Como o pareamento entre negativo e leitura funciona
 
 Para cada leitura de controle negativo encontrada nos fastqs brutos, o programa extrai a subsequência das posições 50–100 e associa essa "assinatura" à placa correspondente. Em seguida, para cada leitura de cada fastq, verifica se ela pertence a uma placa conhecida e, se sim, se sua sequência contém alguma assinatura de negativo daquela placa (distância de edição ≤ 1); em caso positivo, a leitura é descartada do arquivo limpo. O processamento dos arquivos fastq é paralelizado (`ProcessPoolExecutor`).
-
-## Histórico
-
-As três versões anteriores deste script (evoluídas entre setembro e novembro de 2025) foram consolidadas num único script parametrizável. As versões originais continuam disponíveis no histórico do git (commit inicial deste repositório).

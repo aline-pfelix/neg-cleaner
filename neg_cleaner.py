@@ -3,6 +3,9 @@
 # Version: 2.3.0                                                       #
 # -------------------------------------------------------------------- #
 
+"""Remove dos fastqs brutos as leituras contaminadas por sequências de
+controles negativos, comparando-as com assinaturas extraídas por placa."""
+
 import argparse
 import gzip
 import os
