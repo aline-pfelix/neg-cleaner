@@ -1,6 +1,6 @@
 # neg-cleaner — Biodossel/Bioinsecta
 
-O neg-cleaner é um programa que limpa a contaminação de controle negativo dos dados de sequenciamento (Nanopore/metabarcoding) usados no fluxo de trabalho do projeto Biodossel/Bioinsecta.
+O neg-cleaner é um programa que limpa a contaminação de controle negativo dos dados de sequenciamento (Nanopore/DNA barcoding) usados no fluxo de trabalho do projeto Biodossel/Bioinsecta.
 
 ## Qual problema ele resolve
 
@@ -15,7 +15,7 @@ O neg-cleaner identifica esse "vazamento" e remove essas leituras contaminadas d
 
 ## Requisitos
 
-- Python 3.8 ou mais recente
+- Python 3.10 ou mais recente
 - Dependências listadas em `requirements.txt` (biopython, edlib, tqdm):
 
   ```
